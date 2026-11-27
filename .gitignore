@@ -1,0 +1,15 @@
+# Reporte del servicio becario y plan personal
+Servicio_Becario_Reporte_Smart Factory_Robot_Escáner 3D.pdf
+PLAN.md
+
+# Python
+__pycache__/
+
+# Código de UFactory (xarm_ros2), no es nuestro
+xarm_ws/
+
+# Generado por colcon build
+build/
+install/
+log/
+xarm_ws/
