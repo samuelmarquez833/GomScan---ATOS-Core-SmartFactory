@@ -23,6 +23,21 @@ De ahí viene `GomScanCentros/centrosSTL.py` en su versión básica y los modelo
 - Existe un mockup (maqueta de prueba) de calibración. Todavía no está calibrado en la vida real.
 - Está la base de la simulación del robot (xArm 5 en Gazebo).
 
+## Estructura de archivos
+
+```
+GomScan---ATOS-Core-SmartFactory/
+├── GomScanCentros/
+│   ├── centrosSTL.py     # Saca el centro de la pieza desde su STL
+│   └── calibracion.py    # Pasa un punto del escáner a coordenadas del robot
+├── GomScanModels/
+│   ├── cube.stl          # Modelo de prueba (cubo)
+│   └── donut.stl         # Modelo de prueba (dona)
+├── GomScanRobot/
+│   └── mover.py          # Mueve el xArm 5 en Gazebo a un punto (x, y, z)
+└── README.md
+```
+
 Primero vamos con la función de centros.
 
 ## La función de centros
