@@ -13,8 +13,9 @@ cd GomScan---ATOS-Core-SmartFactory
 
 ## Predecesor 
 
-Este proyecto parte del repositorio original de A01385688 (el mismo link de arriba). De ahí viene `GomScanCentros/centrosSTL.py` en su versión básica y los modelos de `GomScanModels/`.
-
+Este proyecto es un fork extendido del repositorio original de
+[A01385688](https://github.com/A01385688/GomScan---ATOS-Core-SmartFactory).
+De ahí viene `GomScanCentros/centrosSTL.py` en su versión básica y los modelos de `GomScanModels/`.
 
 ## Qué hay de nuevo aquí
 
